@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ECHORA — Entertainment That Resonates</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="logo">🍿</span>
+      <span>
+        <b>ECHORA</b>
+        <small>ENTERTAINMENT THAT RESONATES.</small>
+      </span>
+    </a>
+    <nav id="nav">
+      <a href="#discover">Discover</a>
+      <a href="#music">Music</a>
+      <a href="#gaming">Gaming</a>
+      <a href="#arts">Performing Arts</a>
+    </nav>
+    <button class="profile-btn" id="profileBtn">My Library</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">ONE CONNECTED ENTERTAINMENT WORLD</span>
+        <h1>Find what you love.<br>
+          <em>Discover what connects.</em>
+        </h1>
+        <p>Movies, music, series, anime, gaming and performing arts — all in one discovery hub.</p>
+        <a class="primary-btn" href="#discover">
+          Explore ECHORA <span>→</span>
+        </a>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="poster-stack">
+          <span>🎬</span>
+          <span>🎧</span>
+          <span>🎮</span>
+          <span>🎭</span>
+        </div>
+        <div class="art-note">
+          SIX CATEGORIES<br>
+          <b>ONE EXPERIENCE</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-panel">
+      <div>
+        <span class="eyebrow">DISCOVER SOMETHING</span>
+        <h2>What are you in the mood for?</h2>
+      </div>
+      <div class="search-row">
+        <input id="searchInput"
+          placeholder="Search a title, actor, artist, genre..." />
+        <button id="searchBtn">Search</button>
+      </div>
+      <p class="hint" id="searchHint">
+        Try “space adventure”, “A. R. Rahman” or “anime”.
+      </p>
+    </section>
+
+    <section class="section" id="discover">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">01 / DISCOVER STORIES</span>
+          <h2>Explore your entertainment universe</h2>
+        </div>
+        <p>Choose a category to explore its features.</p>
+      </div>
+
+      <div class="category-grid">
+        <button class="category active" data-category="Movies">
+          <span>🎬</span>
+          <b>Movies</b>
+          <small>Find films through cast, crew, genre and remembered details.</small>
+        </button>
+
+        <button class="category" data-category="Series">
+          <span>📺</span>
+          <b>Series</b>
+          <small>Explore episodes, moods, genres and rating trends.</small>
+        </button>
+
+        <button class="category" data-category="Anime">
+          <span>🌸</span>
+          <b>Anime</b>
+          <small>Discover anime, voice cast, studios and related stories.</small>
+        </button>
+
+        <button class="category" data-category="Music">
+          <span>🎧</span>
+          <b>Music</b>
+          <small>Discover songs by artist, place, style and mood.</small>
+        </button>
+
+        <button class="category" data-category="Gaming">
+          <span>🎮</span>
+          <b>Gaming</b>
+          <small>Find related games, trailers and official places to play.</small>
+        </button>
+
+        <button class="category" data-category="Performing Arts">
+          <span>🎭</span>
+          <b>Performing Arts</b>
+          <small>Keep up with events, launches, news and creators.</small>
+        </button>
+      </div>
+
+      <div class="feature-panel" id="categoryPanel">
+        <div>
+          <span class="eyebrow">YOUR SELECTED SPACE</span>
+          <h3 id="categoryTitle">Movies</h3>
+          <p id="categoryDescription">
+            Search using details you remember — cast, director, genre, release year or other clues.
+          </p>
+          <div class="chips" id="categoryChips">
+            <span>Cast & crew</span>
+            <span>Genre</span>
+            <span>Release year</span>
+            <span>Reviews</span>
+          </div>
+        </div>
+
+        <div class="feature-visual">
+          <div class="screen-card">
+            <span class="screen-icon" id="categoryIcon">🎬</span>
+            <b id="screenTitle">Your next favourite story</b>
+            <small>Discover • Explore • Connect</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split-section" id="music">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">02 / DISCOVER AND CREATE</span>
+          <h2>Your music, your mood</h2>
+        </div>
+        <p>A sample Mood Mixer inspired by the project overview.</p>
+      </div>
+
+      <div class="music-layout">
+        <div class="panel mood-panel">
+          <h3>🎚️ Mood Mixer</h3>
+          <p>Choose a mood to see a sample recommendation.</p>
+
+          <div class="mood-options">
+            <button class="mood" data-mood="Dreamy">Dreamy</button>
+            <button class="mood" data-mood="Energetic">Energetic</button>
+            <button class="mood" data-mood="Cinematic">Cinematic</button>
+          </div>
+
+          <div class="recommendation" id="moodResult">
+            <span>✨ YOUR MIX</span>
+            <b>Choose a mood to begin</b>
+            <small>Your personalised suggestions will appear here.</small>
+          </div>
+
+          <button class="text-btn" id="resetMood">Reset mood</button>
+        </div>
+
+        <div class="panel editor-panel">
+          <h3>🎼 Mini Music Editor</h3>
+          <p>A visual concept for creator tools.</p>
+
+          <div class="editor-track">
+            <span>VOCALS</span>
+            <div><i></i></div>
+          </div>
+
+          <div class="editor-track">
+            <span>INSTRUMENTAL</span>
+            <div><i></i></div>
+          </div>
+
+          <div class="editor-track">
+            <span>REMIX</span>
+            <div><i></i></div>
+          </div>
+
+          <button class="outline-btn" id="saveMix">
+            Save sample creation
+          </button>
+          <small id="saveMessage" class="hint"></small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gaming">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">03 / EXPLORE BEYOND THE SCREEN</span>
+          <h2>Connected discoveries</h2>
+        </div>
+        <p>ECHORA helps you find games; it does not host or run them.</p>
+      </div>
+
+      <div class="connection-grid">
+        <div class="panel game-card">
+          <span class="big-emoji">🕹️</span>
+          <span class="eyebrow">GAMING DISCOVERY</span>
+          <h3>From a story to a game</h3>
+          <p>Discover related games, watch trailers or previews, rate them here and continue to an official gaming platform.</p>
+          <ol>
+            <li>Find a related game</li>
+            <li>Watch a trailer or preview</li>
+            <li>Rate it on ECHORA</li>
+            <li>Play elsewhere</li>
+          </ol>
+        </div>
+
+        <div class="panel map-card">
+          <span class="eyebrow">WORLD MAP DISCOVERY</span>
+          <h3>Entertainment has a place</h3>
+          <p>Select a region to explore entertainment connected with it.</p>
+
+          <select id="placeSelect">
+            <option value="">Choose a place</option>
+            <option>Japan</option>
+            <option>India</option>
+            <option>South Korea</option>
+            <option>United States</option>
+          </select>
+
+          <div id="placeResult" class="place-result">
+            Your regional discoveries will appear here.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="arts">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">04 / STAY IN THE LOOP</span>
+          <h2>Performing Arts & community</h2>
+        </div>
+        <p>One shared feed for events, updates and creator content.</p>
+      </div>
+
+      <div class="feed" id="feed">
+        <article class="feed-item">
+          <span class="feed-icon">🎤</span>
+          <div>
+            <span class="tag">MUSIC EVENT</span>
+            <h3>Live music showcase</h3>
+            <p>Discover concerts, artist launches and upcoming performances.</p>
+          </div>
+          <button class="remind">Remind me</button>
+        </article>
+
+        <article class="feed-item">
+          <span class="feed-icon">🎬</span>
+          <div>
+            <span class="tag">MOVIE UPDATE</span>
+            <h3>Behind the scenes</h3>
+            <p>Explore trailers, announcements and creator updates.</p>
+          </div>
+          <button class="remind">Remind me</button>
+        </article>
+
+        <article class="feed-item">
+          <span class="feed-icon">🎭</span>
+          <div>
+            <span class="tag">LIVE PERFORMANCE</span>
+            <h3>Theatre & stage events</h3>
+            <p>Find performances and events from your interests.</p>
+          </div>
+          <button class="remind">Remind me</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section review-section">
+      <div>
+        <span class="eyebrow">YOUR VOICE MATTERS</span>
+        <h2>Rate it. Review it. Connect.</h2>
+        <p>
+          Share your thoughts about a movie, series or anime.
+          This is a front-end demonstration; reviews are not published to a server.
+        </p>
+      </div>
+
+      <form id="reviewForm" class="review-form">
+        <input id="reviewTitle" required placeholder="Title you watched"/>
+
+        <select id="rating">
+          <option value="5">★★★★★ — Loved it</option>
+          <option value="4">★★★★ — Really liked it</option>
+          <option value="3">★★★ — It was okay</option>
+          <option value="2">★★ — Not for me</option>
+          <option value="1">★ — Didn't like it</option>
+        </select>
+
+        <textarea id="reviewText" required placeholder="Write a short review..."></textarea>
+
+        <label class="check">
+          <input type="checkbox" id="spoiler"/>
+          This review contains spoilers
+        </label>
+
+        <button class="primary-btn" type="submit">
+          Post sample review →
+        </button>
+
+        <p id="reviewMessage" class="hint"></p>
+      </form>
+    </section>
+
+    <section class="promise">
+      <span>THE ECHORA PROMISE</span>
+      <h2>Find entertainment your way.<br>
+        Discover what connects.</h2>
+      <p>Keep your library and reviews organised. Stay updated only on what matters to you.</p>
+    </section>
+  </main>
+
+  <footer>
+    <b>ECHORA</b>
+    <span>Entertainment that resonates.</span>
+    <small>Student concept prototype • Sample content only • 2026</small>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
